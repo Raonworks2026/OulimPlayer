@@ -1,0 +1,39 @@
+name: Feature request
+description: An idea or something you'd like Oulim Player to do
+title: "[Request] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: Ideas are welcome! Please check existing issues first so we can keep the discussion in one place. English or Korean is fine.
+  - type: textarea
+    id: what
+    attributes:
+      label: What would you like?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why — what are you trying to do?
+      description: Your setup and the problem this would solve
+    validations:
+      required: true
+  - type: checkboxes
+    id: devices
+    attributes:
+      label: Which devices?
+      options:
+        - label: Windows
+        - label: macOS
+        - label: Android
+        - label: Android TV
+        - label: Fire TV
+        - label: iPhone / iPad
+        - label: Apple TV
+        - label: NAS (Docker)
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: Links, screenshots (please hide personal info)

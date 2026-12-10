@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Send logs privately (in-app report)
+    url: https://oulim.app/en/help/
+    about: Logs can include your NAS address, IPs or folder names. Please send them from the app — Settings › About & Pro › Report a problem. It comes to us privately.
+  - name: User guide · FAQ
+    url: https://oulim.app/en/help/
+    about: Setup guides for PC, NAS (Docker), phones and TVs.

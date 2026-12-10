@@ -1,0 +1,76 @@
+name: Bug report
+description: Something doesn't work as expected
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! This tracker is public — **please don't paste personal info** (NAS addresses, IPs, account names, folder paths).
+        If we need logs, we'll ask you to send them privately from the app (Settings › About & Pro › Report a problem). English or Korean is fine.
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Settings › About & Pro
+      placeholder: e.g. 1.0.4
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      options:
+        - Windows
+        - macOS
+        - Android phone / tablet
+        - Android TV / Google TV
+        - Fire TV
+        - iPhone / iPad
+        - Apple TV
+        - NAS (Docker)
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Device model & OS
+      placeholder: e.g. Apple TV 4K (2nd gen), tvOS 27.3
+  - type: dropdown
+    id: source
+    attributes:
+      label: Where is the video?
+      options:
+        - This device
+        - Oulim PC
+        - NAS (Docker server)
+        - NAS share (SMB / SFTP / WebDAV)
+        - DLNA
+        - URL
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you expected vs. what you saw
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+  - type: input
+    id: format
+    attributes:
+      label: Video / audio format, if you know it
+      placeholder: e.g. MKV, HEVC 4K HDR, DTS-HD MA 7.1
+  - type: input
+    id: audio
+    attributes:
+      label: Audio setup, if it's a sound or passthrough issue
+      placeholder: e.g. soundbar / AVR model, ARC or eARC, passthrough on/off
+  - type: checkboxes
+    id: inapp
+    attributes:
+      label: In-app report
+      options:
+        - label: I also sent an in-app report (so you can match the logs)
