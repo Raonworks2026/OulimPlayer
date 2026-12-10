@@ -1,15 +1,15 @@
 {
-  "version": "1.0.4",
-  "date": "2026-12-10",
-  "url": "https://github.com/Raonworks2026/OulimPlayer/releases/tag/v1.0.4",
+  "version": "1.0.5",
+  "date": "2026-12-11",
+  "url": "https://github.com/Raonworks2026/OulimPlayer/releases/tag/v1.0.5",
   "windows": {
-    "msi": "https://github.com/Raonworks2026/OulimPlayer/releases/download/v1.0.4/OulimPlayer-windows-x64.msi",
-    "sha256": "c318733350b2aa0452e8b1cfdfc37f97f5d3da32f629aa60440674acf20c3dcc"
+    "msi": "https://github.com/Raonworks2026/OulimPlayer/releases/download/v1.0.5/OulimPlayer-windows-x64.msi",
+    "sha256": "ffd29918850bd447637fd58ec8480cc08daf70252f3074c23a824f088be67e0f"
   },
-  "sig": "H0puZkgGLYxMUgoLwBJgb9fXDhoEZBNv5eCQr0qNdTlNAsZ4wsVMTVvLUe/+JPwsqn6K9/cjDNwXiIOecJu2Cw==",
+  "sig": "1XR6VlqS+AUWt5dQn8sDdeXS3woD8G4v1biLL2PGnkg1eaB/q5amnkESA95uAALlRqQtll9APuAzhKl8Le5eDQ==",
   "mac": {
-    "dmg": "https://github.com/Raonworks2026/OulimPlayer/releases/download/v1.0.4/OulimPlayer-macos.dmg",
-    "sha256": "566eb9578ade594e8d2206a44b63920ab55032cba078b7a93d9bef80cf7581d2",
-    "sig": "rhhsk3QYtxzqBXlBdX/GqPjVBV6YY4VOBcLEFvP06crVgkVztWNeIJ0ed+0ZTo/d2yz1GeuJsqn0GItheSDeCg=="
+    "dmg": "https://github.com/Raonworks2026/OulimPlayer/releases/download/v1.0.5/OulimPlayer-macos.dmg",
+    "sha256": "be82a07d787ecc99d5d3aac15933f94ca73b7b7e49b4119d9b5595e795a400e1",
+    "sig": "A4iAOeeI31j6OStOExw9zyHW+q73vWb4Ch+nfwvARTsDIzxpQPoXoV2gdLkopbiZT4k/FCz7OZniW+xRb4Y5BA=="
   }
 }
