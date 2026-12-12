@@ -4,6 +4,7 @@
 # 1. Change the two marked lines (your storage path and your NAS user id).
 # 2. docker compose up -d
 # 3. Open http://<NAS address>:45800 and enter the setup code from: docker logs oulim-player
+# 4. Install Oulim Player on your phone, tablet or TV and register it: https://oulim.app/en/
 services:
   oulim-player:
     image: ghcr.io/raonworks2026/oulim-player-nas:latest
