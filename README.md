@@ -14,7 +14,7 @@ This repository hosts the **Windows and macOS installers** and the **NAS compose
 |---|---|---|
 | Windows 10 / 11 (64-bit) | `OulimPlayer-windows-x64.msi` | Coming soon |
 | macOS | `OulimPlayer-macos.dmg` | Coming soon |
-| NAS (Docker · x64 · ARM64) | `nas/compose.yaml` | Coming soon (beta) |
+| NAS (Docker · x64 · ARM64) | `nas/compose.yaml` | [Download](nas/compose.yaml) |
 
 All versions and release notes: [Releases](https://github.com/Raonworks2026/OulimPlayer/releases)
 
@@ -26,7 +26,7 @@ Phones, tablets and TVs get Oulim Player from their app store (Google Play · Ap
 - **One library** — folders from this PC, your NAS and other PCs, sorted into movies, series and music, with posters and Continue watching.
 - **Straight from your NAS** — SMB, SFTP, WebDAV and DLNA, played directly. No downloading, no transcoding.
 - **Your PC as a NAS** — leave Oulim Player running and your phone and TV can watch this PC's videos, even away from home, with no relay server.
-- **Runs on your NAS (beta)** — install Oulim Player NAS on a NAS that runs Docker, and it organizes your videos and streams them to your phone and TV with no PC left on.
+- **Runs on your NAS** — install Oulim Player NAS on a NAS that runs Docker, and it organizes your videos and streams them to your phone and TV with no PC left on.
 - **Your history stays yours** — watch history, resume points and NAS passwords stay on this device. No account, no cloud, no analytics.
 
 ## Install
@@ -42,10 +42,11 @@ Phones, tablets and TVs get Oulim Player from their app store (Google Play · Ap
 
 Coming soon.
 
-### NAS (Docker, beta)
+### NAS (Docker)
 
-Oulim Player NAS will be published together with the app launch — it can't be installed yet.
-Step-by-step instructions are in the guide [Install Oulim on a NAS (beta)](https://oulim.app/en/guides/nas/).
+Download `nas/compose.yaml`, change the two marked lines (your NAS user id and your video storage), and run it with Container Manager, Container Station or `docker compose`.
+We keep extending support to more NAS models — if something doesn't work on yours, tell us with **Report a problem** in the admin page.
+Step-by-step instructions are in the guide [Install Oulim on a NAS](https://oulim.app/en/guides/nas/).
 
 ### Updates
 

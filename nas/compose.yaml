@@ -1,4 +1,4 @@
-# Oulim Player NAS (beta)
+# Oulim Player NAS
 # Guide: https://oulim.app/en/guides/nas/
 #
 # 1. Change the two marked lines (your storage path and your NAS user id).
@@ -6,7 +6,7 @@
 # 3. Open http://<NAS address>:45800 and enter the setup code from: docker logs oulim-player
 services:
   oulim-player:
-    image: ghcr.io/raonworks2026/oulim-player-nas:beta
+    image: ghcr.io/raonworks2026/oulim-player-nas:latest
     container_name: oulim-player
     network_mode: host
     user: "1000:1000"              # <- your NAS user id (id -u : id -g)
