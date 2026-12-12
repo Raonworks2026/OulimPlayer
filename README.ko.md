@@ -12,9 +12,9 @@
 
 | 플랫폼 | 파일 | |
 |---|---|---|
-| Windows 10 / 11 (64비트) | `OulimPlayer-windows-x64.msi` | 곧 출시 |
-| macOS | `OulimPlayer-macos.dmg` | 곧 출시 |
-| NAS (Docker · x64 · ARM64) | `nas/compose.yaml` | 곧 출시 (베타) |
+| Windows 10 / 11 (64비트) | `OulimPlayer-windows-x64.msi` | [최신 판 받기](https://github.com/Raonworks2026/OulimPlayer/releases/latest/download/OulimPlayer-windows-x64.msi) |
+| macOS | `OulimPlayer-macos.dmg` | [최신 판 받기](https://github.com/Raonworks2026/OulimPlayer/releases/latest/download/OulimPlayer-macos.dmg) |
+| NAS (Docker · x64 · ARM64) | `nas/compose.yaml` | [받기](nas/compose.yaml) |
 
 모든 판과 바뀐 점은 [Releases](https://github.com/Raonworks2026/OulimPlayer/releases)에서 볼 수 있어요.
 
@@ -26,7 +26,7 @@
 - **라이브러리를 한곳에** — 이 PC · NAS · 다른 PC에 있는 영상을 영화 · 시리즈 · 음악으로 정리하고, 포스터와 이어보기까지 보여 줘요.
 - **NAS 바로 재생** — SMB · SFTP · WebDAV · DLNA로 연결해, 다운로드나 변환 없이 바로 재생해요.
 - **PC를 NAS처럼** — Oulim Player를 켜 두면 휴대폰 · TV에서 이 PC의 영상을 볼 수 있어요. 집 밖에서도 중계 서버 없이 연결돼요.
-- **NAS에 직접 설치 (베타)** — Docker가 되는 NAS에 Oulim Player NAS를 설치하면, PC를 켜 두지 않아도 NAS가 영상을 정리하고 휴대폰 · TV로 보내 줘요.
+- **NAS에 직접 설치** — Docker가 되는 NAS에 Oulim Player NAS를 설치하면, PC를 켜 두지 않아도 NAS가 영상을 정리하고 휴대폰 · TV로 보내 줘요.
 - **기록은 내 기기에만** — 시청 기록 · 이어보기 위치 · NAS 비밀번호는 이 기기에만 남아요. 계정도 클라우드도 사용 통계도 없어요.
 
 ## 설치
@@ -40,16 +40,19 @@
 
 ### macOS
 
-곧 출시해요.
+1. `OulimPlayer-macos.dmg` 를 받아 열어요.
+2. **Oulim Player** 를 **응용 프로그램** 폴더로 끌어다 놓고, 거기서 열어요. Apple 공증을 받은 앱이에요.
+3. 처음 켜면 라이브러리에 넣을 폴더를 골라요. 휴대폰 · TV 에서 이 Mac 의 영상을 보려면 미디어 서버를 켜고, macOS 가 들어오는 연결이나 로컬 네트워크 허용을 물으면 허용해요.
 
-### NAS (Docker, 베타)
+### NAS (Docker)
 
-앱 출시와 함께 공개해요. 지금은 아직 설치할 수 없어요.
-설치 방법은 홈페이지 설명서 [NAS에 Oulim 설치하기 (베타)](https://oulim.app/ko/guides/nas/)에 있어요.
+`nas/compose.yaml` 을 받아 표시된 두 줄(NAS 사용자 번호 · 영상 저장 장치)만 고친 뒤 Container Manager · Container Station · `docker compose` 로 실행해요.
+여러 NAS 기종에서 쓸 수 있게 계속 넓혀 가고 있어요 — 내 NAS에서 잘 안 되면 관리 화면의 **문제 신고**로 알려 주세요.
+설치 방법은 홈페이지 설명서 [NAS에 Oulim 설치하기](https://oulim.app/ko/guides/nas/)에 있어요.
 
 ### 업데이트
 
-데스크탑용 Oulim Player는 하루에 한 번 최신 버전 번호만 확인해요. 기기 정보는 보내지 않아요. 새 판이 있으면 여기 Release로 가는 링크를 보여 주고, 스스로 설치하지는 않아요. **설정 › 개인정보 · 잠금 › 새 버전 자동 확인**에서 끌 수 있어요.
+데스크탑용 Oulim Player는 하루에 한 번 최신 버전 번호만 확인해요. 기기 정보는 보내지 않아요. 새 판이 있으면 **알림**에 카드로 알려 주고, **업데이트**를 고르면 여기 Release 에서 설치 파일을 받아 서명을 확인한 뒤 설치하고 다시 켜요. 설정 · 등록한 기기 · 라이브러리는 그대로예요. 고르지 않으면 스스로 업데이트하지 않고, **설정 › 개인정보 · 잠금 › 새 버전 자동 확인**에서 확인을 끌 수 있어요.
 
 NAS용 Oulim Player NAS도 스스로 업데이트하지 않아요. 새 판이 나오면 관리 화면에 알리고, NAS마다 업데이트하는 방법을 보여 줘요.
 

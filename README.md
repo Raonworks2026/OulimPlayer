@@ -12,8 +12,8 @@ This repository hosts the **Windows and macOS installers** and the **NAS compose
 
 | Platform | File | |
 |---|---|---|
-| Windows 10 / 11 (64-bit) | `OulimPlayer-windows-x64.msi` | Coming soon |
-| macOS | `OulimPlayer-macos.dmg` | Coming soon |
+| Windows 10 / 11 (64-bit) | `OulimPlayer-windows-x64.msi` | [Download the latest](https://github.com/Raonworks2026/OulimPlayer/releases/latest/download/OulimPlayer-windows-x64.msi) |
+| macOS | `OulimPlayer-macos.dmg` | [Download the latest](https://github.com/Raonworks2026/OulimPlayer/releases/latest/download/OulimPlayer-macos.dmg) |
 | NAS (Docker · x64 · ARM64) | `nas/compose.yaml` | [Download](nas/compose.yaml) |
 
 All versions and release notes: [Releases](https://github.com/Raonworks2026/OulimPlayer/releases)
@@ -40,7 +40,9 @@ Phones, tablets and TVs get Oulim Player from their app store (Google Play · Ap
 
 ### macOS
 
-Coming soon.
+1. Download `OulimPlayer-macos.dmg` and open it.
+2. Drag **Oulim Player** into **Applications** and open it from there. The app is notarized by Apple.
+3. On first launch, pick the folders you want in your library. To let your phone or TV watch this Mac, turn on the media server and allow it when macOS asks about incoming connections or the local network.
 
 ### NAS (Docker)
 
@@ -50,7 +52,7 @@ Step-by-step instructions are in the guide [Install Oulim on a NAS](https://ouli
 
 ### Updates
 
-Oulim Player for desktop checks once a day whether a newer version is out — it asks only for the latest version number and sends no device information. If there is one, it shows a link to the release here. It never installs anything by itself, and you can turn the check off with **Settings › Privacy & lock › Check for updates automatically**.
+Oulim Player for desktop checks once a day whether a newer version is out — it asks only for the latest version number and sends no device information. If there is one, it shows a card in **Notifications**. When you choose **Update**, it downloads the installer from the release here, checks its signature, installs it and restarts — your settings, devices and library stay. It never updates unless you choose to, and you can turn the check off with **Settings › Privacy & lock › Check for updates automatically**.
 
 Oulim Player NAS doesn't update itself either. When a new version is out, its admin page tells you and shows how to update on your NAS.
 
