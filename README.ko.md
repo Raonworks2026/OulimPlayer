@@ -10,15 +10,16 @@
 
 ## 내려받기
 
-| 플랫폼 | 파일 | |
+| 플랫폼 | 파일 · 스토어 | |
 |---|---|---|
 | Windows 10 / 11 (64비트) | `OulimPlayer-windows-x64.msi` | [최신 판 받기](https://github.com/Raonworks2026/OulimPlayer/releases/latest/download/OulimPlayer-windows-x64.msi) |
 | macOS | `OulimPlayer-macos.dmg` | [최신 판 받기](https://github.com/Raonworks2026/OulimPlayer/releases/latest/download/OulimPlayer-macos.dmg) |
 | NAS (Docker · x64 · ARM64) | `nas/compose.yaml` | [받기](nas/compose.yaml) |
+| Android 휴대폰 · 태블릿 | Google Play | [Google Play에서 받기](https://oulim.app/dl/android) |
+| iPhone · iPad · Apple TV | App Store | [App Store에서 받기](https://oulim.app/dl/ios/kr) |
+| Android TV | Google Play | 곧 출시 |
 
 모든 판과 바뀐 점은 [Releases](https://github.com/Raonworks2026/OulimPlayer/releases)에서 볼 수 있어요.
-
-휴대폰 · 태블릿 · TV용 Oulim Player는 여기가 아니라 앱 스토어(Google Play · App Store)에서 받아요.
 
 ## 이런 걸 해요
 
@@ -48,13 +49,27 @@
 
 `nas/compose.yaml` 을 받아 표시된 두 줄(NAS 사용자 번호 · 영상 저장 장치)만 고친 뒤 Container Manager · Container Station · `docker compose` 로 실행해요.
 여러 NAS 기종에서 쓸 수 있게 계속 넓혀 가고 있어요 — 내 NAS에서 잘 안 되면 관리 화면의 **문제 신고**로 알려 주세요.
-설치 방법은 홈페이지 설명서 [NAS에 Oulim 설치하기](https://oulim.app/ko/guides/nas/)에 있어요.
+설치 방법은 홈페이지 설명서 [NAS에 Oulim 설치하기](https://oulim.app/ko/guides/nas/)에 있어요. 컨테이너가 폴더를 읽지 못하면 [NAS Docker 권한 문제 해결](https://oulim.app/ko/guides/nas-permissions/)을 봐 주세요.
+
+영상을 보려면 휴대폰 · 태블릿 · TV에 Oulim Player를 설치하고([Google Play](https://oulim.app/dl/android) · [App Store](https://oulim.app/dl/ios/kr)), 앱에서 NAS에 등록해요.
+더 보기: [홈페이지](https://oulim.app/ko/) · [설명서 전체](https://oulim.app/ko/guides/)
 
 ### 업데이트
 
 데스크탑용 Oulim Player는 하루에 한 번 최신 버전 번호만 확인해요. 기기 정보는 보내지 않아요. 새 판이 있으면 **알림**에 카드로 알려 주고, **업데이트**를 고르면 여기 Release 에서 설치 파일을 받아 서명을 확인한 뒤 설치하고 다시 켜요. 설정 · 등록한 기기 · 라이브러리는 그대로예요. 고르지 않으면 스스로 업데이트하지 않고, **설정 › 개인정보 · 잠금 › 새 버전 자동 확인**에서 확인을 끌 수 있어요.
 
 NAS용 Oulim Player NAS도 스스로 업데이트하지 않아요. 새 판이 나오면 관리 화면에 알리고, NAS마다 업데이트하는 방법을 보여 줘요.
+
+## 설명서
+
+그림과 함께 따라 하는 설명서는 홈페이지에 있어요 — [설명서 전체](https://oulim.app/ko/guides/).
+
+- [시작하기](https://oulim.app/ko/guides/start/)
+- [PC를 NAS처럼 사용하기](https://oulim.app/ko/guides/pc-nas/)
+- [NAS · 네트워크 연결](https://oulim.app/ko/guides/network/)
+- [NAS에 Oulim 설치하기](https://oulim.app/ko/guides/nas/)
+- [기기 간 파일 · 설정 전송](https://oulim.app/ko/guides/transfer/)
+- [재생 화면 조작](https://oulim.app/ko/guides/playback/)
 
 ## 무료 · Pro
 

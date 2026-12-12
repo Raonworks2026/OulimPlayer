@@ -10,15 +10,16 @@ This repository hosts the **Windows and macOS installers** and the **NAS compose
 
 ## Download
 
-| Platform | File | |
+| Platform | File or store | |
 |---|---|---|
 | Windows 10 / 11 (64-bit) | `OulimPlayer-windows-x64.msi` | [Download the latest](https://github.com/Raonworks2026/OulimPlayer/releases/latest/download/OulimPlayer-windows-x64.msi) |
 | macOS | `OulimPlayer-macos.dmg` | [Download the latest](https://github.com/Raonworks2026/OulimPlayer/releases/latest/download/OulimPlayer-macos.dmg) |
 | NAS (Docker · x64 · ARM64) | `nas/compose.yaml` | [Download](nas/compose.yaml) |
+| Android phone · tablet | Google Play | [Get it on Google Play](https://oulim.app/dl/android) |
+| iPhone · iPad · Apple TV | App Store | [Get it on the App Store](https://oulim.app/dl/ios/us) |
+| Android TV | Google Play | Coming soon |
 
 All versions and release notes: [Releases](https://github.com/Raonworks2026/OulimPlayer/releases)
-
-Phones, tablets and TVs get Oulim Player from their app store (Google Play · App Store), not from here.
 
 ## What it does
 
@@ -48,13 +49,27 @@ Phones, tablets and TVs get Oulim Player from their app store (Google Play · Ap
 
 Download `nas/compose.yaml`, change the two marked lines (your NAS user id and your video storage), and run it with Container Manager, Container Station or `docker compose`.
 We keep extending support to more NAS models — if something doesn't work on yours, tell us with **Report a problem** in the admin page.
-Step-by-step instructions are in the guide [Install Oulim on a NAS](https://oulim.app/en/guides/nas/).
+Step-by-step instructions are in the guide [Install Oulim on a NAS](https://oulim.app/en/guides/nas/). If the container can't read your folders, see [Fixing NAS Docker permission problems](https://oulim.app/en/guides/nas-permissions/).
+
+To watch, install Oulim Player on your phone, tablet or TV — [Google Play](https://oulim.app/dl/android) · [App Store](https://oulim.app/dl/ios/us) — and register it with the NAS from the app.
+More: [Homepage](https://oulim.app/en/) · [All guides](https://oulim.app/en/guides/)
 
 ### Updates
 
 Oulim Player for desktop checks once a day whether a newer version is out — it asks only for the latest version number and sends no device information. If there is one, it shows a card in **Notifications**. When you choose **Update**, it downloads the installer from the release here, checks its signature, installs it and restarts — your settings, devices and library stay. It never updates unless you choose to, and you can turn the check off with **Settings › Privacy & lock › Check for updates automatically**.
 
 Oulim Player NAS doesn't update itself either. When a new version is out, its admin page tells you and shows how to update on your NAS.
+
+## Guides
+
+Step-by-step guides with pictures are on the homepage — [All guides](https://oulim.app/en/guides/).
+
+- [Getting started](https://oulim.app/en/guides/start/)
+- [Use your PC as a NAS](https://oulim.app/en/guides/pc-nas/)
+- [NAS and network connections](https://oulim.app/en/guides/network/)
+- [Install Oulim on a NAS](https://oulim.app/en/guides/nas/)
+- [Move files and settings between devices](https://oulim.app/en/guides/transfer/)
+- [Playback controls](https://oulim.app/en/guides/playback/)
 
 ## Free and Pro
 
