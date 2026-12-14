@@ -79,6 +79,7 @@ Pro is bought separately on each platform. A Pro phone, tablet or TV that you ha
 ## Questions and problems
 
 - **Something went wrong?** In the app, open **Settings › About & Pro › Help › Report a problem**. On a NAS, use **Report a problem** at the bottom left of the admin page. Nothing is sent until you press Send, and personal details such as addresses and paths are masked.
+- **Questions and ideas?** Open an issue here: [New issue](https://github.com/Raonworks2026/OulimPlayer/issues/new/choose) (bug report or feature request). For app errors, **Report a problem** in the app is faster because logs are included.
 
 ## Open source
 
